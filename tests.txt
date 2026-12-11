@@ -43,3 +43,12 @@
 42	series --func third --eps 0.000001	ОШИБКА: точность должна быть больше 0 и не грубее 0.0001; код 1
 43	series --func sqplus	Сообщение argparse: требуется --terms или --eps; код 2
 44	integrate --func ratio --from 0 --to 20 --steps 0	ОШИБКА: количество шагов вне диапазона; код 1
+45	fill -c 5 --seed 42	63 -72 -94 89 -30
+46	fill -c 0	ОШИБКА: количество элементов вне диапазона 1..1000000
+47	sort -m bubble -i example.txt	-76 -5 24 43 81; Массив отсортирован.
+48	sort -m selection -i example.txt -o example_sorted.txt	Записано элементов: 5 в файл example_sorted.txt; Массив отсортирован.
+49	sort -m insertion -i example.txt	-76 -5 24 43 81; Массив отсортирован.
+50	sort -m counting -i example.txt --order desc	81 43 24 -5 -76; Массив отсортирован.
+51	search -v 43 -i example_sorted.txt	Значение 43 имеет элемент с индексом 4.
+52	search -v 15 -i example_sorted.txt	Значение 15 не найдено.
+53	search -v 43 -i example.txt	ОШИБКА: массив не упорядочен по возрастанию
